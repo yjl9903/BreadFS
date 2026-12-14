@@ -263,7 +263,7 @@ importers:
         specifier: workspace:*
         version: link:../core
       fflate:
-        specifier: ^0.8.3
+        specifier: ^0.8.4
         version: 0.8.4
       memfs:
         specifier: ^4.80.1
