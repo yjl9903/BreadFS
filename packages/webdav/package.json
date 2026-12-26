@@ -43,10 +43,10 @@
   },
   "dependencies": {
     "@breadfs/core": "workspace:*",
-    "webdav": "^5.11.0"
+    "webdav": "^5.12.0"
   },
   "devDependencies": {
-    "@breadc/death": "1.0.0-beta.18",
+    "@breadc/death": "1.0.0-beta.23",
     "@breadfs/internal": "workspace:*",
     "@breadfs/node": "workspace:*",
     "get-port-please": "^3.2.0",
