@@ -18,7 +18,7 @@
     "bumpp": "latest",
     "dotenv": "^18.0.10",
     "tsdown": "^0.23.13",
-    "turbo": "^2.11.18",
+    "turbo": "^2.11.19",
     "typescript": "^6.0.3",
     "vite": "^8.4.6",
     "vitest": "^5.1.2"
